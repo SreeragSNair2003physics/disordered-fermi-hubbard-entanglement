@@ -19,6 +19,9 @@ A partial numerical reproduction of Figure 3(a,b) in Nokhostin Helm, Leipner-Joh
 |           1.468 |        0.304 |        0.309 |
 |           1,000 |        0.317 |        0.349 |
 
+<img width="777" height="549" alt="Wortis_Figure3_Reproduction" src="https://github.com/user-attachments/assets/8c3ec64d-e9d3-44b4-8922-72f716460c5b" />
+
+
 The curves show the early rise, peak and dip of the published L = 4 traces, with modestly greater interacting entropy at late sampled times. The notebook includes a comparison with approximate readings from the published figure and pointwise standard errors of the means.
 
 ## Scope and limitations
